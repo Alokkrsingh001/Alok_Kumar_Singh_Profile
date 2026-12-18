@@ -1,83 +1,101 @@
 # Alok_Kumar_Singh_Profile
 My GitHub profile README
-# Hi there, I'm Alok Kumar Singh 👋
+# 👋 Hi, I'm Alok Kumar Singh
 
-### 💻 Aspiring Software Developer | BCA Student
+### Aspiring Software Developer | Java & Spring Boot | BCA Student
 
-I'm a Bachelor of Computer Applications (BCA) student at CIMAGE Group of Institutions, Patna, India. I enjoy learning programming, exploring backend development, and building practical applications that solve real-world problems.
+📍 Patna, Bihar, India
+
+I'm a BCA student at CIMAGE Group of Institutions who enjoys building practical software applications and learning how backend systems work. I'm focused on strengthening my Java development, database management, and problem-solving skills through hands-on projects.
 
 - 🔭 **Currently building:** ODC Workforce Management Platform
-- ☕ **Backend development:** Java, Spring Boot
+- ☕ **Backend:** Java, Spring Boot, Spring MVC
 - 🗄️ **Database:** MySQL
-- 🌐 **Web technologies:** HTML, CSS, JavaScript, Thymeleaf
-- 🧰 **Tools:** Git, GitHub, VS Code, Maven
-- 📚 **Currently learning:** Data Structures & Algorithms and software development best practices
-- 🎯 **Career goal:** Grow as a software developer and contribute to meaningful projects
+- 🌐 **Web:** HTML, CSS, JavaScript, Thymeleaf
+- 🧰 **Tools:** Git, GitHub, Maven, VS Code
+- 🌱 **Learning:** Data Structures & Algorithms and software development best practices
+- 🎯 **Goal:** Start my career in software development and contribute to real-world applications
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+**Backend & Database**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+**Frontend & Tools**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
 ## 🚀 Featured Project
 
-### ODC Workforce Management Platform
+### 🏨 ODC Workforce Management Platform
 
-A web application designed to help hotels, administrators, and workers manage workforce requirements and duty operations.
+A Java-based web application designed to streamline workforce operations for hotels, administrators, and workers.
 
-**Core modules:**
-- 👥 Worker registration and admin approval
+**Key modules**
+
+- 👥 Worker registration and administrator approval
 - 🏨 Hotel and worker management
-- 📋 Duty assignments and worker confirmations
-- 🕒 Attendance management
+- 📋 Duty assignment and worker confirmation
+- 🕒 Attendance tracking and management
 - 💰 Worker payment records and hotel billing
 - 🔐 Role-based authentication and access control
 
-**Technology stack**
+**Built with:** Java 21 · Spring Boot · MySQL · Thymeleaf · Spring Security · Maven
 
-`Java` `Spring Boot` `MySQL` `Thymeleaf` `Spring Security` `Maven`
+**What I'm learning through this project:** MVC architecture, SQL database integration, authentication, role-based access, and end-to-end application development.
 
-> This is an ongoing project. Features listed above should reflect the modules implemented in the current version.
+🔗 [Explore my repositories](https://github.com/Alokkrsingh001?tab=repositories)
 
 ---
 
-## 🛠️ Technical Skills
+## 💻 More Projects
 
-| Category | Technologies |
+Explore my repositories for programming practice and web development projects.
+
+| Project | Description |
 |---|---|
-| Programming Languages | Java, Python, C, C++ |
-| Backend | Spring Boot, Spring MVC |
-| Frontend | HTML, CSS, JavaScript, Thymeleaf |
-| Database | MySQL, SQL |
-| Tools | Git, GitHub, VS Code, Maven |
-| Other Technologies | Docker, PHP |
+| 🌦️ Live Weather Prediction | Weather-related web project |
+| 📰 Live News Web | News-focused web application |
+| 🧮 Calculator | Calculator project |
+| 🐍 CodeSoft | Programming practice |
+| 💡 CodeAlpha | Development practice |
+
+🔗 [View all repositories](https://github.com/Alokkrsingh001?tab=repositories)
 
 ---
 
-## 📌 Other Projects
+## 📊 GitHub Statistics
 
-Explore my repositories to see my learning projects, experiments, and practical implementations.
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alokkrsingh001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-- 🌦️ **Live Weather Prediction** — Web project
-- 📰 **Live News Web** — Web development project
-- 🧮 **Calculator** — Calculator interface project
-- 🐍 **CodeSoft** — Programming practice
-- 💡 **CodeAlpha** — Development and coding practice
-
-See my repositories: [github.com/Alokkrsingh001](https://github.com/Alokkrsingh001)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Alokkrsingh001&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-## 📈 My GitHub Activity
+## 🤝 Connect With Me
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alokkrsingh001&show_icons=true&hide_border=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Alokkrsingh001&layout=compact&hide_border=true&theme=tokyonight)
-
----
-
-## 🤝 Let's Connect
-
-- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/alok-kumar-singh-b68292293/)
-- 💻 **GitHub:** [Alokkrsingh001](https://github.com/Alokkrsingh001)
+[![GitHub](https://img.shields.io/badge/GitHub-Alokkrsingh001-181717?style=for-the-badge&logo=github)](https://github.com/Alokkrsingh001)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alok-kumar-singh-b68292293/)
 
 ---
 
-⭐ *Learning every day, building practical projects, and improving one step at a time.*
+⭐ *Building practical projects, learning continuously, and growing as a developer.*
